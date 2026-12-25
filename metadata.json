@@ -1,0 +1,6 @@
+{
+  "name": "FRONT44 — Low-Poly WW2 FPS",
+  "description": "3D low-poly WW2 ground-combat FPS with Conquest and Tank Battle modes across four large battlefields.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
